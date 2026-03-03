@@ -20,7 +20,7 @@ type TranslationMap = Record<string, string>;
 const ko: TranslationMap = {
   'hero.subtitle': '원하는 도메인의 가용성을 빠르게 확인하세요',
   'hero.subtitleWithResults': '추가로 검색하거나 필터를 적용하세요',
-  'features.searchTlds': '50+ TLD 동시 검색',
+  'features.searchTlds': '400+ TLD 검색 지원',
   'features.realtimePrice': '실시간 가격 확인',
   'features.fastSearch': '빠른 검색 속도',
   'features.smartSuggestions': '스마트 추천',
@@ -63,14 +63,18 @@ const ko: TranslationMap = {
   'error.enterQuery': '검색어를 입력해주세요.',
   'error.apiKeyMissing': 'Name.com API 인증 정보가 설정되지 않았습니다. .env.local 파일에 NAMECOM_USERNAME과 NAMECOM_TOKEN을 설정해주세요.',
   'error.searchError': '도메인 검색 중 오류가 발생했습니다.',
+  'error.rateLimit': '요청이 너무 많습니다. 잠시 후 다시 시도해주세요.',
+  'loadMore.button': '더 많은 TLD 보기',
+  'loadMore.loading': '로딩 중...',
+  'loadMore.allLoaded': '총 {total}개 TLD 검색 완료',
   'footer.tagline': 'DomainHunt - 빠르고 강력한 도메인 검색',
-  'footer.supportedTlds': '50+ TLD 기본 검색 · 특정 TLD 직접 검색 가능 (예: myapp.photography)',
+  'footer.supportedTlds': '400+ TLD 지원 · 특정 TLD 직접 검색 가능 (예: myapp.photography)',
 };
 
 const en: TranslationMap = {
   'hero.subtitle': 'Check domain availability quickly',
   'hero.subtitleWithResults': 'Search more or apply filters',
-  'features.searchTlds': 'Search 50+ TLDs at once',
+  'features.searchTlds': 'Search 400+ TLDs',
   'features.realtimePrice': 'Real-time price check',
   'features.fastSearch': 'Fast search speed',
   'features.smartSuggestions': 'Smart suggestions',
@@ -113,14 +117,18 @@ const en: TranslationMap = {
   'error.enterQuery': 'Please enter a search term.',
   'error.apiKeyMissing': 'Name.com API credentials are not configured. Please set NAMECOM_USERNAME and NAMECOM_TOKEN in your .env.local file.',
   'error.searchError': 'An error occurred during domain search.',
+  'error.rateLimit': 'Too many requests. Please try again in a moment.',
+  'loadMore.button': 'Load more TLDs',
+  'loadMore.loading': 'Loading...',
+  'loadMore.allLoaded': 'All {total} TLDs searched',
   'footer.tagline': 'DomainHunt - Fast & powerful domain search',
-  'footer.supportedTlds': '50+ TLDs by default · Search any TLD directly (e.g., myapp.photography)',
+  'footer.supportedTlds': '400+ TLDs supported · Search any TLD directly (e.g., myapp.photography)',
 };
 
 const es: TranslationMap = {
   'hero.subtitle': 'Verifica la disponibilidad de dominios rápidamente',
   'hero.subtitleWithResults': 'Busca más o aplica filtros',
-  'features.searchTlds': 'Busca 50+ TLDs a la vez',
+  'features.searchTlds': 'Busca en 400+ TLDs',
   'features.realtimePrice': 'Precios en tiempo real',
   'features.fastSearch': 'Búsqueda rápida',
   'features.smartSuggestions': 'Sugerencias inteligentes',
@@ -163,14 +171,18 @@ const es: TranslationMap = {
   'error.enterQuery': 'Por favor, ingresa un término de búsqueda.',
   'error.apiKeyMissing': 'Las credenciales de la API de Name.com no están configuradas. Establece NAMECOM_USERNAME y NAMECOM_TOKEN en tu archivo .env.local.',
   'error.searchError': 'Ocurrió un error durante la búsqueda de dominios.',
+  'error.rateLimit': 'Demasiadas solicitudes. Inténtalo de nuevo en un momento.',
+  'loadMore.button': 'Ver más TLDs',
+  'loadMore.loading': 'Cargando...',
+  'loadMore.allLoaded': '{total} TLDs buscados en total',
   'footer.tagline': 'DomainHunt - Búsqueda de dominios rápida y potente',
-  'footer.supportedTlds': '50+ TLDs por defecto · Busca cualquier TLD directamente (ej: myapp.photography)',
+  'footer.supportedTlds': '400+ TLDs soportados · Busca cualquier TLD directamente (ej: myapp.photography)',
 };
 
 const zh: TranslationMap = {
   'hero.subtitle': '快速检查域名可用性',
   'hero.subtitleWithResults': '继续搜索或应用筛选',
-  'features.searchTlds': '同时搜索 50+ 顶级域名',
+  'features.searchTlds': '支持 400+ 顶级域名',
   'features.realtimePrice': '实时价格查询',
   'features.fastSearch': '极速搜索',
   'features.smartSuggestions': '智能推荐',
@@ -213,14 +225,18 @@ const zh: TranslationMap = {
   'error.enterQuery': '请输入搜索词。',
   'error.apiKeyMissing': 'Name.com API 凭证未配置。请在 .env.local 文件中设置 NAMECOM_USERNAME 和 NAMECOM_TOKEN。',
   'error.searchError': '域名搜索过程中发生错误。',
+  'error.rateLimit': '请求过多，请稍后再试。',
+  'loadMore.button': '查看更多 TLD',
+  'loadMore.loading': '加载中...',
+  'loadMore.allLoaded': '共搜索 {total} 个 TLD',
   'footer.tagline': 'DomainHunt - 快速强大的域名搜索',
-  'footer.supportedTlds': '默认搜索 50+ 顶级域名 · 可直接搜索任何 TLD（例: myapp.photography）',
+  'footer.supportedTlds': '支持 400+ 顶级域名 · 可直接搜索任何 TLD（例: myapp.photography）',
 };
 
 const fr: TranslationMap = {
   'hero.subtitle': 'Vérifiez rapidement la disponibilité des domaines',
   'hero.subtitleWithResults': 'Recherchez davantage ou appliquez des filtres',
-  'features.searchTlds': 'Recherche simultanée de 50+ TLDs',
+  'features.searchTlds': 'Recherche dans 400+ TLDs',
   'features.realtimePrice': 'Prix en temps réel',
   'features.fastSearch': 'Recherche rapide',
   'features.smartSuggestions': 'Suggestions intelligentes',
@@ -263,14 +279,18 @@ const fr: TranslationMap = {
   'error.enterQuery': 'Veuillez saisir un terme de recherche.',
   'error.apiKeyMissing': 'Les identifiants API Name.com ne sont pas configurés. Veuillez définir NAMECOM_USERNAME et NAMECOM_TOKEN dans votre fichier .env.local.',
   'error.searchError': 'Une erreur est survenue lors de la recherche de domaines.',
+  'error.rateLimit': 'Trop de requêtes. Veuillez réessayer dans un instant.',
+  'loadMore.button': 'Voir plus de TLDs',
+  'loadMore.loading': 'Chargement...',
+  'loadMore.allLoaded': '{total} TLDs recherchés au total',
   'footer.tagline': 'DomainHunt - Recherche de domaines rapide et puissante',
-  'footer.supportedTlds': '50+ TLDs par défaut · Recherche directe de tout TLD (ex: myapp.photography)',
+  'footer.supportedTlds': '400+ TLDs supportés · Recherche directe de tout TLD (ex: myapp.photography)',
 };
 
 const it: TranslationMap = {
   'hero.subtitle': 'Verifica rapidamente la disponibilità dei domini',
   'hero.subtitleWithResults': 'Cerca di più o applica i filtri',
-  'features.searchTlds': 'Cerca 50+ TLD contemporaneamente',
+  'features.searchTlds': 'Cerca in 400+ TLD',
   'features.realtimePrice': 'Prezzi in tempo reale',
   'features.fastSearch': 'Ricerca veloce',
   'features.smartSuggestions': 'Suggerimenti intelligenti',
@@ -313,14 +333,18 @@ const it: TranslationMap = {
   'error.enterQuery': 'Inserisci un termine di ricerca.',
   'error.apiKeyMissing': 'Le credenziali API di Name.com non sono configurate. Imposta NAMECOM_USERNAME e NAMECOM_TOKEN nel file .env.local.',
   'error.searchError': 'Si è verificato un errore durante la ricerca dei domini.',
+  'error.rateLimit': 'Troppe richieste. Riprova tra un momento.',
+  'loadMore.button': 'Carica più TLD',
+  'loadMore.loading': 'Caricamento...',
+  'loadMore.allLoaded': '{total} TLD cercati in totale',
   'footer.tagline': 'DomainHunt - Ricerca di domini veloce e potente',
-  'footer.supportedTlds': '50+ TLD di default · Cerca qualsiasi TLD direttamente (es: myapp.photography)',
+  'footer.supportedTlds': '400+ TLD supportati · Cerca qualsiasi TLD direttamente (es: myapp.photography)',
 };
 
 const ar: TranslationMap = {
   'hero.subtitle': 'تحقق بسرعة من توفر النطاقات',
   'hero.subtitleWithResults': 'ابحث أكثر أو طبّق الفلاتر',
-  'features.searchTlds': 'بحث في 50+ نطاق علوي في آن واحد',
+  'features.searchTlds': 'بحث في 400+ نطاق علوي',
   'features.realtimePrice': 'أسعار فورية',
   'features.fastSearch': 'بحث سريع',
   'features.smartSuggestions': 'اقتراحات ذكية',
@@ -363,14 +387,18 @@ const ar: TranslationMap = {
   'error.enterQuery': 'يرجى إدخال مصطلح البحث.',
   'error.apiKeyMissing': 'لم يتم تكوين بيانات اعتماد API الخاصة بـ Name.com. يرجى تعيين NAMECOM_USERNAME و NAMECOM_TOKEN في ملف .env.local.',
   'error.searchError': 'حدث خطأ أثناء البحث عن النطاقات.',
+  'error.rateLimit': 'طلبات كثيرة جداً. يرجى المحاولة بعد قليل.',
+  'loadMore.button': 'عرض المزيد من النطاقات',
+  'loadMore.loading': 'جاري التحميل...',
+  'loadMore.allLoaded': 'تم البحث في {total} نطاق علوي',
   'footer.tagline': 'DomainHunt - بحث سريع وقوي عن النطاقات',
-  'footer.supportedTlds': '50+ نطاق علوي افتراضياً · ابحث عن أي نطاق مباشرة (مثال: myapp.photography)',
+  'footer.supportedTlds': '400+ نطاق علوي مدعوم · ابحث عن أي نطاق مباشرة (مثال: myapp.photography)',
 };
 
 const hi: TranslationMap = {
   'hero.subtitle': 'डोमेन की उपलब्धता तुरंत जाँचें',
   'hero.subtitleWithResults': 'और खोजें या फ़िल्टर लागू करें',
-  'features.searchTlds': 'एक साथ 50+ TLD खोजें',
+  'features.searchTlds': '400+ TLD में खोजें',
   'features.realtimePrice': 'रियल-टाइम मूल्य जाँच',
   'features.fastSearch': 'तेज़ खोज गति',
   'features.smartSuggestions': 'स्मार्ट सुझाव',
@@ -413,8 +441,12 @@ const hi: TranslationMap = {
   'error.enterQuery': 'कृपया एक खोज शब्द दर्ज करें।',
   'error.apiKeyMissing': 'Name.com API क्रेडेंशियल कॉन्फ़िगर नहीं हैं। कृपया .env.local फ़ाइल में NAMECOM_USERNAME और NAMECOM_TOKEN सेट करें।',
   'error.searchError': 'डोमेन खोज के दौरान एक त्रुटि हुई।',
+  'error.rateLimit': 'बहुत अधिक अनुरोध। कृपया कुछ समय बाद पुनः प्रयास करें।',
+  'loadMore.button': 'और TLD देखें',
+  'loadMore.loading': 'लोड हो रहा है...',
+  'loadMore.allLoaded': 'कुल {total} TLD खोजे गए',
   'footer.tagline': 'DomainHunt - तेज़ और शक्तिशाली डोमेन खोज',
-  'footer.supportedTlds': 'डिफ़ॉल्ट में 50+ TLD · किसी भी TLD को सीधे खोजें (उदा: myapp.photography)',
+  'footer.supportedTlds': '400+ TLD समर्थित · किसी भी TLD को सीधे खोजें (उदा: myapp.photography)',
 };
 
 export const translations: Record<Locale, TranslationMap> = {

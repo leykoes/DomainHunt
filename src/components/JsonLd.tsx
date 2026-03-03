@@ -4,7 +4,7 @@ export default function JsonLd() {
     '@type': 'WebApplication',
     name: 'DomainHunt',
     url: 'https://domainhunt.is-ready.app',
-    description: 'Check domain availability instantly. Search 50+ TLDs at once, compare prices, and find your perfect domain name.',
+    description: 'Check domain availability instantly. Search 400+ TLDs, compare prices, and find your perfect domain name.',
     applicationCategory: 'UtilityApplication',
     operatingSystem: 'Any',
     offers: {
@@ -14,7 +14,7 @@ export default function JsonLd() {
     },
     inLanguage: ['en', 'ko', 'es', 'zh', 'fr', 'it', 'ar', 'hi'],
     featureList: [
-      'Search 50+ TLDs simultaneously',
+      'Search 400+ TLDs',
       'Real-time domain availability checking',
       'Price comparison across registrars',
       'Premium and auction domain detection',

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     default: 'DomainHunt - Fast & Powerful Domain Search',
     template: '%s | DomainHunt',
   },
-  description: 'Check domain availability instantly. Search 50+ TLDs simultaneously, compare prices, and find your perfect domain name.',
+  description: 'Check domain availability instantly. Search 400+ TLDs, compare prices, and find your perfect domain name.',
   keywords: [
     'domain search', 'domain availability', 'domain registration',
     'domain name checker', 'bulk domain search', 'TLD search',
@@ -37,12 +37,12 @@ export const metadata: Metadata = {
     url: 'https://domainhunt.is-ready.app',
     siteName: 'DomainHunt',
     title: 'DomainHunt - Fast & Powerful Domain Search',
-    description: 'Check domain availability instantly. Search 50+ TLDs simultaneously and compare prices.',
+    description: 'Check domain availability instantly. Search 400+ TLDs and compare prices.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'DomainHunt - Fast & Powerful Domain Search',
-    description: 'Check domain availability instantly. Search 50+ TLDs at once.',
+    description: 'Check domain availability instantly. Search 400+ TLDs at once.',
     creator: '@domainhunt',
   },
   verification: {
