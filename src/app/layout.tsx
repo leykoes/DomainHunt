@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://domainhunt.com'),
+  metadataBase: new URL('https://domainhunt.is-ready.app'),
   title: {
     default: 'DomainHunt - Fast & Powerful Domain Search',
     template: '%s | DomainHunt',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     alternateLocale: ['ko_KR', 'es_ES', 'zh_CN', 'fr_FR', 'it_IT', 'ar_SA', 'hi_IN'],
-    url: 'https://domainhunt.com',
+    url: 'https://domainhunt.is-ready.app',
     siteName: 'DomainHunt',
     title: 'DomainHunt - Fast & Powerful Domain Search',
     description: 'Check domain availability instantly. Search 50+ TLDs simultaneously and compare prices.',
@@ -49,17 +49,17 @@ export const metadata: Metadata = {
     google: 'google-site-verification-code',
   },
   alternates: {
-    canonical: 'https://domainhunt.com',
+    canonical: 'https://domainhunt.is-ready.app',
     languages: {
-      'en': 'https://domainhunt.com',
-      'ko': 'https://domainhunt.com',
-      'es': 'https://domainhunt.com',
-      'zh': 'https://domainhunt.com',
-      'fr': 'https://domainhunt.com',
-      'it': 'https://domainhunt.com',
-      'ar': 'https://domainhunt.com',
-      'hi': 'https://domainhunt.com',
-      'x-default': 'https://domainhunt.com',
+      'en': 'https://domainhunt.is-ready.app',
+      'ko': 'https://domainhunt.is-ready.app',
+      'es': 'https://domainhunt.is-ready.app',
+      'zh': 'https://domainhunt.is-ready.app',
+      'fr': 'https://domainhunt.is-ready.app',
+      'it': 'https://domainhunt.is-ready.app',
+      'ar': 'https://domainhunt.is-ready.app',
+      'hi': 'https://domainhunt.is-ready.app',
+      'x-default': 'https://domainhunt.is-ready.app',
     },
   },
 };

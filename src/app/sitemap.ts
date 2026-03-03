@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://domainhunt.com';
+  const baseUrl = 'https://domainhunt.is-ready.app';
   const languages = ['en', 'ko', 'es', 'zh', 'fr', 'it', 'ar', 'hi'];
 
   const languageAlternates = Object.fromEntries([

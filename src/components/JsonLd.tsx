@@ -3,7 +3,7 @@ export default function JsonLd() {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: 'DomainHunt',
-    url: 'https://domainhunt.com',
+    url: 'https://domainhunt.is-ready.app',
     description: 'Check domain availability instantly. Search 50+ TLDs at once, compare prices, and find your perfect domain name.',
     applicationCategory: 'UtilityApplication',
     operatingSystem: 'Any',
@@ -26,20 +26,20 @@ export default function JsonLd() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'DomainHunt',
-    url: 'https://domainhunt.com',
-    logo: 'https://domainhunt.com/icon-512.png',
+    url: 'https://domainhunt.is-ready.app',
+    logo: 'https://domainhunt.is-ready.app/icon-512.png',
   };
 
   const website = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'DomainHunt',
-    url: 'https://domainhunt.com',
+    url: 'https://domainhunt.is-ready.app',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://domainhunt.com/?q={search_term_string}',
+        urlTemplate: 'https://domainhunt.is-ready.app/?q={search_term_string}',
       },
       'query-input': 'required name=search_term_string',
     },
