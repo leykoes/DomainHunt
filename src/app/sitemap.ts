@@ -2,20 +2,22 @@ import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://domainhunt.com';
+  const languages = ['en', 'ko', 'es', 'zh', 'fr', 'it', 'ar', 'hi'];
+
+  const languageAlternates = Object.fromEntries([
+    ...languages.map((lang) => [lang, baseUrl]),
+    ['x-default', baseUrl],
+  ]);
 
   return [
     {
       url: baseUrl,
       lastModified: new Date(),
-      changeFrequency: 'daily',
+      changeFrequency: 'weekly',
       priority: 1,
+      alternates: {
+        languages: languageAlternates,
+      },
     },
-    // 추후 추가 페이지가 생기면 여기에 추가
-    // {
-    //   url: `${baseUrl}/about`,
-    //   lastModified: new Date(),
-    //   changeFrequency: 'monthly',
-    //   priority: 0.8,
-    // },
   ];
 }
